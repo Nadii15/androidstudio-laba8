@@ -1,0 +1,11 @@
+package com.ryckluk.androidstudio_laba8.model
+
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
+
+data class Anime(
+    @StringRes val titleResoureId:Int,
+    @StringRes val descriptionResourceId:Int,
+    @DrawableRes val imageResourceId: Int
+) {
+}
